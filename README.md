@@ -1,12 +1,19 @@
-# HTML and CSS Projects
-This is a display of sample websites that I made using HTML and CSS.
+# Mohammad Iqbal's Portfolio Website
 
-## Projects
-* Space Station Site
-* Movie Theater Site
+This is my live portfolio website built with HTML, CSS, and JavaScript, deployed using GitHub Pages.
 
-### Space Station Site
-This page is an example home page for a Space travel company. It's styled using CSS and contains a navbar, image containers, and a form.
+## Live Website
+[View Portfolio Website](https://iqbalkhan190012-oss.github.io/my-portfolio/)
 
-### Movie Theater Site
-This page is an example home page for a Movie theater that is styled using Bootstrap 4. It contains many Bootstrap components including but not limited to a navbar, jumbotron, form, cards, and dropdowns.
+## Features
+- Responsive layout with custom CSS
+- Background typing video
+- Smooth scrolling navigation
+- JavaScript Dark Mode toggle
+- JavaScript contact form validation
+- Dynamic footer copyright year
+
+## Technologies Used
+- HTML5
+- CSS3
+- JavaScript
